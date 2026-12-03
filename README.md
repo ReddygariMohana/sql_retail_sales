@@ -3,8 +3,7 @@
 ## Project Overview
 
 **Project Title**: Retail Sales Analysis  
-**Database Platform**: PostgreSQL (p1_retail_db)  
-**Tools Used**: PostgreSQL, VS Code, Excel  
+**Database Platform**: PostgreSQL   
 
 ---
 
